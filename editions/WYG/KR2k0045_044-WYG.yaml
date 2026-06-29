@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR2k0045/WYG/v1/juan/44
+seq: 44
+front:
+  text: 欽定四庫全書
+  hash: sha256:64d9ff2e7643d8cd3464e7f4c9e75c7d6d85eb6ee80c540d6dcbeeab187b9ddc
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR2k0045_WYG_044-1a, image: WYG0528/WYG0528-0559c.png}
+body:
+  text: 江西通志卷四十四封爵表二劉宋右劉宋共七十八人内采増者二十一人右齊共四十九人内采増者十八人縣侯熊曇朗考義陽屬安陸始興屬南海皆不屬豫章永化豫章書雖注云即南昌亦無確據似應從刪江西通志卷四十四
+  hash: sha256:2d5f67ec5bed6120bea13652c71189e835c6425ab027a339ea43b64a42840111
+metadata:
+  title: 江西通志
+  edition:
+    short: WYG
+    label: 【四庫全書・文淵閣】
+  date: '2015-08-24 22:41:43.977601'
+  juan_title: 卷四十四
+  source:
+    repository: kanripo
+    path: KR2k0045/KR2k0045_044.txt
+hash: sha256:3593ac3601b3cb9f82db6b1295adec51f48b3b5c26cec5fc52294d787783706d
